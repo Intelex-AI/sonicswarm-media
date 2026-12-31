@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T18:01:46Z",
+  "generated_at": "2026-12-31T20:02:39Z",
   "current_phase": "phase1_discovery",
   "phases": [
     {
@@ -97,14 +97,13 @@
       "Synthwave Pop": 0.3
     },
     "language_mix": {
-      "ar": 0.5,
-      "en": 0.3,
-      "mixed": 0.2
+      "en": 0.65,
+      "ar": 0.35
     },
     "slots": [
       {
         "weekday": "Sun",
-        "time_cairo": "19:00",
+        "time_cairo": "21:00",
         "kind": "long"
       },
       {
@@ -114,12 +113,12 @@
       },
       {
         "weekday": "Fri",
-        "time_cairo": "18:00",
+        "time_cairo": "21:00",
         "kind": "short"
       },
       {
         "weekday": "Mon",
-        "time_cairo": "18:00",
+        "time_cairo": "19:00",
         "kind": "short"
       }
     ]
@@ -127,8 +126,8 @@
   "calendar": [
     {
       "date_cairo": "2027-01-01",
-      "time_cairo": "18:00",
-      "publish_at_utc": "2027-01-01T16:00:00Z",
+      "time_cairo": "21:00",
+      "publish_at_utc": "2027-01-01T19:00:00Z",
       "kind": "short",
       "track_id": null,
       "title": "Next Short (planned)",
@@ -136,8 +135,8 @@
     },
     {
       "date_cairo": "2027-01-03",
-      "time_cairo": "19:00",
-      "publish_at_utc": "2027-01-03T17:00:00Z",
+      "time_cairo": "21:00",
+      "publish_at_utc": "2027-01-03T19:00:00Z",
       "kind": "long",
       "track_id": null,
       "title": "Next song (planned)",
@@ -145,8 +144,8 @@
     },
     {
       "date_cairo": "2027-01-04",
-      "time_cairo": "18:00",
-      "publish_at_utc": "2027-01-04T16:00:00Z",
+      "time_cairo": "19:00",
+      "publish_at_utc": "2027-01-04T17:00:00Z",
       "kind": "short",
       "track_id": null,
       "title": "Next Short (planned)",
@@ -163,8 +162,8 @@
     },
     {
       "date_cairo": "2027-01-08",
-      "time_cairo": "18:00",
-      "publish_at_utc": "2027-01-08T16:00:00Z",
+      "time_cairo": "21:00",
+      "publish_at_utc": "2027-01-08T19:00:00Z",
       "kind": "short",
       "track_id": null,
       "title": "Next Short (planned)",
@@ -172,8 +171,8 @@
     },
     {
       "date_cairo": "2027-01-10",
-      "time_cairo": "19:00",
-      "publish_at_utc": "2027-01-10T17:00:00Z",
+      "time_cairo": "21:00",
+      "publish_at_utc": "2027-01-10T19:00:00Z",
       "kind": "long",
       "track_id": null,
       "title": "Next song (planned)",
@@ -181,8 +180,8 @@
     },
     {
       "date_cairo": "2027-01-11",
-      "time_cairo": "18:00",
-      "publish_at_utc": "2027-01-11T16:00:00Z",
+      "time_cairo": "19:00",
+      "publish_at_utc": "2027-01-11T17:00:00Z",
       "kind": "short",
       "track_id": null,
       "title": "Next Short (planned)",
@@ -200,9 +199,14 @@
   ],
   "strategy_notes": [
     {
-      "created_at": "2026-12-31T18:01:46Z",
+      "created_at": "2026-12-31T20:02:39Z",
       "title": "Keep exploring",
       "body": "Insufficient per-cluster samples yet (need 3+ videos and 500+ views per cluster). Holding a balanced mix so one spike doesn't hijack the channel."
+    },
+    {
+      "created_at": "2026-12-31T20:02:39Z",
+      "title": "English vs Arabic Audience Split",
+      "body": "Running separate pure English clips (US/UK/EU, 21:00 Cairo) and pure Arabic clips (Egypt/Gulf, 19:00 Cairo) at 65% EN / 35% AR until both audiences have 2+ scored tracks."
     }
   ],
   "throttle": {
