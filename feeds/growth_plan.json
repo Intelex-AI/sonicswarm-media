@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-31T18:01:46Z",
+  "current_phase": "phase1_discovery",
+  "phases": [
+    {
+      "id": "phase1_discovery",
+      "name": "Phase 1 · Discovery",
+      "description": "2 full songs + 4–5 Shorts per week to test genres, BPMs and languages.",
+      "status": "active"
+    },
+    {
+      "id": "phase2_scale_winners",
+      "name": "Phase 2 · Scale Winners",
+      "description": "3 songs/week + 1 Short/day shifting toward top retention & CTR clusters.",
+      "status": "upcoming"
+    },
+    {
+      "id": "phase3_compilations",
+      "name": "Phase 3 · Compilation Mixes",
+      "description": "Bi-weekly 30–60 min mixes built from existing unique tracks to push watch hours.",
+      "status": "upcoming"
+    },
+    {
+      "id": "ypp_tier1",
+      "name": "YPP Tier 1",
+      "description": "500 subs + 3 uploads/90d + 3,000 long-form hours (12 mo) or 3M Shorts views (90 d).",
+      "status": "upcoming"
+    },
+    {
+      "id": "ypp_tier2",
+      "name": "YPP Tier 2",
+      "description": "1,000 subs + 4,000 long-form hours (12 mo) or 10M Shorts views (90 d).",
+      "status": "upcoming"
+    }
+  ],
+  "milestones": {
+    "subscribers": {
+      "current": 36.0,
+      "tier1_target": 500,
+      "tier2_target": 1000,
+      "alt_tier1_target": null,
+      "alt_tier2_target": null
+    },
+    "long_form_watch_hours_12mo": {
+      "current": 47.9,
+      "tier1_target": 3000.0,
+      "tier2_target": 4000.0,
+      "alt_tier1_target": null,
+      "alt_tier2_target": null
+    },
+    "shorts_views_90d": {
+      "current": 5400.0,
+      "tier1_target": 3000000,
+      "tier2_target": 10000000,
+      "alt_tier1_target": null,
+      "alt_tier2_target": null
+    },
+    "uploads_90d": {
+      "current": 0,
+      "tier1_target": 3,
+      "tier2_target": null,
+      "alt_tier1_target": null,
+      "alt_tier2_target": null
+    }
+  },
+  "eta": {
+    "ypp_tier1": {
+      "date": "2029-05-12",
+      "confidence": "estimate",
+      "based_on_days": 14,
+      "limiting_factor": "long_form_watch_hours"
+    },
+    "ypp_tier2": {
+      "date": "2030-03-01",
+      "confidence": "estimate",
+      "based_on_days": 14,
+      "limiting_factor": "long_form_watch_hours"
+    }
+  },
+  "growth_rate_14d": {
+    "subs_per_day": 1.5,
+    "watch_hours_per_day": 3.42,
+    "shorts_views_per_day": 60.0
+  },
+  "schedule": {
+    "long_per_week": 2,
+    "shorts_per_week": 5,
+    "compilations_per_2_weeks": 0,
+    "bpm_window": [
+      90,
+      120
+    ],
+    "genre_mix": {
+      "Mahraganat Pop": 0.4,
+      "Arabic Pop": 0.3,
+      "Synthwave Pop": 0.3
+    },
+    "language_mix": {
+      "ar": 0.5,
+      "en": 0.3,
+      "mixed": 0.2
+    },
+    "slots": [
+      {
+        "weekday": "Sun",
+        "time_cairo": "19:00",
+        "kind": "long"
+      },
+      {
+        "weekday": "Thu",
+        "time_cairo": "19:00",
+        "kind": "long"
+      },
+      {
+        "weekday": "Fri",
+        "time_cairo": "18:00",
+        "kind": "short"
+      },
+      {
+        "weekday": "Mon",
+        "time_cairo": "18:00",
+        "kind": "short"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "date_cairo": "2027-01-01",
+      "time_cairo": "18:00",
+      "publish_at_utc": "2027-01-01T16:00:00Z",
+      "kind": "short",
+      "track_id": null,
+      "title": "Next Short (planned)",
+      "status": "planned"
+    },
+    {
+      "date_cairo": "2027-01-03",
+      "time_cairo": "19:00",
+      "publish_at_utc": "2027-01-03T17:00:00Z",
+      "kind": "long",
+      "track_id": null,
+      "title": "Next song (planned)",
+      "status": "planned"
+    },
+    {
+      "date_cairo": "2027-01-04",
+      "time_cairo": "18:00",
+      "publish_at_utc": "2027-01-04T16:00:00Z",
+      "kind": "short",
+      "track_id": null,
+      "title": "Next Short (planned)",
+      "status": "planned"
+    },
+    {
+      "date_cairo": "2027-01-07",
+      "time_cairo": "19:00",
+      "publish_at_utc": "2027-01-07T17:00:00Z",
+      "kind": "long",
+      "track_id": null,
+      "title": "Next song (planned)",
+      "status": "planned"
+    },
+    {
+      "date_cairo": "2027-01-08",
+      "time_cairo": "18:00",
+      "publish_at_utc": "2027-01-08T16:00:00Z",
+      "kind": "short",
+      "track_id": null,
+      "title": "Next Short (planned)",
+      "status": "planned"
+    },
+    {
+      "date_cairo": "2027-01-10",
+      "time_cairo": "19:00",
+      "publish_at_utc": "2027-01-10T17:00:00Z",
+      "kind": "long",
+      "track_id": null,
+      "title": "Next song (planned)",
+      "status": "planned"
+    },
+    {
+      "date_cairo": "2027-01-11",
+      "time_cairo": "18:00",
+      "publish_at_utc": "2027-01-11T16:00:00Z",
+      "kind": "short",
+      "track_id": null,
+      "title": "Next Short (planned)",
+      "status": "planned"
+    },
+    {
+      "date_cairo": "2027-01-14",
+      "time_cairo": "19:00",
+      "publish_at_utc": "2027-01-14T17:00:00Z",
+      "kind": "long",
+      "track_id": null,
+      "title": "Next song (planned)",
+      "status": "planned"
+    }
+  ],
+  "strategy_notes": [
+    {
+      "created_at": "2026-12-31T18:01:46Z",
+      "title": "Keep exploring",
+      "body": "Insufficient per-cluster samples yet (need 3+ videos and 500+ views per cluster). Holding a balanced mix so one spike doesn't hijack the channel."
+    }
+  ],
+  "throttle": {
+    "active": false,
+    "reason": null
+  }
+}

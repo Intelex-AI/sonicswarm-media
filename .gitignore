@@ -1,0 +1,15 @@
+# Hard block: never allow secrets or keys inside sonicswarm-media
+.env
+.env.*
+*.pem
+*.key
+*.jks
+*.keystore
+key.properties
+*secret*
+*token*
+kaggle.json
+client_secrets.json
+*.db
+*.py
+*.mp4
