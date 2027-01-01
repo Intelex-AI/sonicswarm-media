@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T08:26:18Z",
+  "generated_at": "2027-01-01T20:06:52Z",
   "source": "youtube_analytics",
   "channel": {
     "title": "SonicSwarm",
-    "subscribers": 36,
-    "total_views": 251,
-    "watch_hours_total": 5.0,
+    "subscribers": 53,
+    "total_views": 5,
+    "watch_hours_total": 0.0,
     "total_tracks_published": 0,
     "avg_retention_pct": 0.0,
     "avg_ctr_pct": 0.0
@@ -210,10 +210,10 @@
     },
     {
       "date": "2026-12-30",
-      "views": 246,
-      "watch_hours": 5.05,
-      "subs_gained": 2,
-      "subs_total": 36
+      "views": 0,
+      "watch_hours": 0.0,
+      "subs_gained": 0,
+      "subs_total": 53
     }
   ],
   "genre_performance": [],
