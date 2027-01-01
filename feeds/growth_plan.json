@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T20:02:39Z",
+  "generated_at": "2027-01-01T01:04:48Z",
   "current_phase": "phase1_discovery",
   "phases": [
     {
@@ -66,13 +66,13 @@
   },
   "eta": {
     "ypp_tier1": {
-      "date": "2029-05-12",
+      "date": "2029-05-13",
       "confidence": "estimate",
       "based_on_days": 14,
       "limiting_factor": "long_form_watch_hours"
     },
     "ypp_tier2": {
-      "date": "2030-03-01",
+      "date": "2030-03-02",
       "confidence": "estimate",
       "based_on_days": 14,
       "limiting_factor": "long_form_watch_hours"
@@ -88,17 +88,19 @@
     "shorts_per_week": 5,
     "compilations_per_2_weeks": 0,
     "bpm_window": [
-      90,
-      120
+      76,
+      140
     ],
     "genre_mix": {
-      "Mahraganat Pop": 0.4,
-      "Arabic Pop": 0.3,
-      "Synthwave Pop": 0.3
+      "Alternative Hard Rock": 0.35,
+      "Egyptian Melodic Trap": 0.23,
+      "Cinematic Electronic Rock": 0.18,
+      "Arabic Emotional Indie": 0.14,
+      "Dark Melodic Bass & Trance": 0.1
     },
     "language_mix": {
-      "en": 0.65,
-      "ar": 0.35
+      "en": 0.64,
+      "ar": 0.36
     },
     "slots": [
       {
@@ -124,15 +126,6 @@
     ]
   },
   "calendar": [
-    {
-      "date_cairo": "2027-01-01",
-      "time_cairo": "21:00",
-      "publish_at_utc": "2027-01-01T19:00:00Z",
-      "kind": "short",
-      "track_id": null,
-      "title": "Next Short (planned)",
-      "status": "planned"
-    },
     {
       "date_cairo": "2027-01-03",
       "time_cairo": "21:00",
@@ -195,18 +188,27 @@
       "track_id": null,
       "title": "Next song (planned)",
       "status": "planned"
+    },
+    {
+      "date_cairo": "2027-01-15",
+      "time_cairo": "21:00",
+      "publish_at_utc": "2027-01-15T19:00:00Z",
+      "kind": "short",
+      "track_id": null,
+      "title": "Next Short (planned)",
+      "status": "planned"
     }
   ],
   "strategy_notes": [
     {
-      "created_at": "2026-12-31T20:02:39Z",
-      "title": "Keep exploring",
-      "body": "Insufficient per-cluster samples yet (need 3+ videos and 500+ views per cluster). Holding a balanced mix so one spike doesn't hijack the channel."
+      "created_at": "2027-01-01T01:04:48Z",
+      "title": "Seeded from your Anghami taste DNA",
+      "body": "Insufficient per-cluster YouTube samples yet (need 3+ videos and 500+ views per cluster). Following your SS playlist cluster weights until performance data accumulates."
     },
     {
-      "created_at": "2026-12-31T20:02:39Z",
+      "created_at": "2027-01-01T01:04:48Z",
       "title": "English vs Arabic Audience Split",
-      "body": "Running separate pure English clips (US/UK/EU, 21:00 Cairo) and pure Arabic clips (Egypt/Gulf, 19:00 Cairo) at 65% EN / 35% AR until both audiences have 2+ scored tracks."
+      "body": "Running separate pure English clips (US/UK/EU, 21:00 Cairo) and pure Arabic clips (Egypt/Gulf, 19:00 Cairo) at 64% EN / 36% AR until both audiences have 2+ scored tracks."
     }
   ],
   "throttle": {
