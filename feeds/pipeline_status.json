@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T01:25:36Z",
+  "generated_at": "2027-01-01T01:28:22Z",
   "scheduler": {
     "paused": false,
     "auto_publish": false,
@@ -8,11 +8,11 @@
   },
   "kaggle": {
     "weekly_quota_hours": 30.0,
-    "remaining_hours": null,
-    "used_hours": null,
+    "remaining_hours": 24.5,
+    "used_hours": 5.5,
     "resets_at": "2027-01-02T00:00:00Z",
-    "last_batch_at": null,
-    "last_batch_status": "running"
+    "last_batch_at": "2026-12-31T18:01:40Z",
+    "last_batch_status": "complete"
   },
   "youtube_quota": {
     "reset_at_utc": "2027-01-01T08:00:00Z",
@@ -30,11 +30,11 @@
     }
   },
   "queue": {
-    "briefs_pending": 1,
-    "awaiting_approval": 0,
+    "briefs_pending": 0,
+    "awaiting_approval": 2,
     "scheduled": 0
   },
-  "last_successful_batch_at": null,
+  "last_successful_batch_at": "2026-12-31T18:01:40Z",
   "compliance_blocks_7d": 0,
   "recent_blocks": []
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T01:25:36Z",
+  "generated_at": "2027-01-01T01:28:22Z",
   "current_phase": "phase1_discovery",
   "phases": [
     {
@@ -36,21 +36,21 @@
   ],
   "milestones": {
     "subscribers": {
-      "current": 53.0,
+      "current": 36.0,
       "tier1_target": 500,
       "tier2_target": 1000,
       "alt_tier1_target": null,
       "alt_tier2_target": null
     },
     "long_form_watch_hours_12mo": {
-      "current": 0.0,
+      "current": 5.0,
       "tier1_target": 3000.0,
       "tier2_target": 4000.0,
       "alt_tier1_target": null,
       "alt_tier2_target": null
     },
     "shorts_views_90d": {
-      "current": 0.0,
+      "current": 5400.0,
       "tier1_target": 3000000,
       "tier2_target": 10000000,
       "alt_tier1_target": null,
@@ -66,41 +66,40 @@
   },
   "eta": {
     "ypp_tier1": {
-      "date": null,
-      "confidence": "unknown",
+      "date": "2049-10-11",
+      "confidence": "estimate",
       "based_on_days": 14,
-      "limiting_factor": null
+      "limiting_factor": "long_form_watch_hours"
     },
     "ypp_tier2": {
-      "date": null,
-      "confidence": "unknown",
+      "date": "2057-05-20",
+      "confidence": "estimate",
       "based_on_days": 14,
-      "limiting_factor": null
+      "limiting_factor": "long_form_watch_hours"
     }
   },
   "growth_rate_14d": {
-    "subs_per_day": 0.0,
-    "watch_hours_per_day": 0.0,
-    "shorts_views_per_day": 0.0
+    "subs_per_day": 0.14,
+    "watch_hours_per_day": 0.36,
+    "shorts_views_per_day": 60.0
   },
   "schedule": {
     "long_per_week": 2,
     "shorts_per_week": 5,
     "compilations_per_2_weeks": 0,
     "bpm_window": [
-      74,
-      128
+      76,
+      138
     ],
     "genre_mix": {
-      "Arabic Pop": 0.5,
-      "Arabic Indie": 0.2,
-      "Egyptian Trap": 0.1,
-      "Mahraganat Pop": 0.1,
-      "Arabic Lo-fi": 0.1
+      "Alternative Hard Rock": 0.55,
+      "Cinematic Electronic Rock": 0.2,
+      "Egyptian Melodic Trap": 0.15,
+      "Arabic Emotional Indie": 0.1
     },
     "language_mix": {
-      "en": 0.33,
-      "ar": 0.67
+      "en": 0.75,
+      "ar": 0.25
     },
     "slots": [
       {
@@ -201,14 +200,14 @@
   ],
   "strategy_notes": [
     {
-      "created_at": "2027-01-01T01:25:36Z",
+      "created_at": "2027-01-01T01:28:22Z",
       "title": "Seeded from your Anghami taste DNA",
       "body": "Insufficient per-cluster YouTube samples yet (need 3+ videos and 500+ views per cluster). Following your SS playlist cluster weights until performance data accumulates."
     },
     {
-      "created_at": "2027-01-01T01:25:36Z",
+      "created_at": "2027-01-01T01:28:22Z",
       "title": "English vs Arabic Audience Split",
-      "body": "Running separate pure English clips (US/UK/EU, 21:00 Cairo) and pure Arabic clips (Egypt/Gulf, 19:00 Cairo) at 33% EN / 67% AR until both audiences have 2+ scored tracks."
+      "body": "Running separate pure English clips (US/UK/EU, 21:00 Cairo) and pure Arabic clips (Egypt/Gulf, 19:00 Cairo) at 75% EN / 25% AR until both audiences have 2+ scored tracks."
     }
   ],
   "throttle": {
