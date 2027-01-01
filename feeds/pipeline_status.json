@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T04:58:46Z",
+  "generated_at": "2027-01-01T08:26:18Z",
   "scheduler": {
     "paused": false,
     "auto_publish": false,
@@ -15,7 +15,7 @@
     "last_batch_status": "running"
   },
   "youtube_quota": {
-    "reset_at_utc": "2027-01-01T08:00:00Z",
+    "reset_at_utc": "2027-01-02T08:00:00Z",
     "videos_insert": {
       "used": 0,
       "limit": 100
@@ -31,7 +31,7 @@
   },
   "queue": {
     "briefs_pending": 5,
-    "awaiting_approval": 2,
+    "awaiting_approval": 5,
     "scheduled": 0
   },
   "last_successful_batch_at": "2026-12-31T18:01:40Z",
