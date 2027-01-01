@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T01:28:22Z",
+  "generated_at": "2027-01-01T01:58:40Z",
   "media_visibility": "public",
   "tracks": [
     {
@@ -15,8 +15,8 @@
       "key": "D minor",
       "mood": "uplifting",
       "duration_sec": 32.0,
-      "audio_url": "https://github.com/Intelex-AI/sonicswarm-media/releases/download/tracks-2027-01/ss-20261231-001.mp3",
-      "short_audio_url": "https://github.com/Intelex-AI/sonicswarm-media/releases/download/tracks-2027-01/ss-20261231-001_short.mp3",
+      "audio_url": "https://github.com/Intelex-AI/sonicswarm-media/releases/download/tracks-2026-12/ss-20261231-001.mp3",
+      "short_audio_url": "https://github.com/Intelex-AI/sonicswarm-media/releases/download/tracks-2026-12/ss-20261231-001_short.mp3",
       "lrc_url": "https://raw.githubusercontent.com/Intelex-AI/sonicswarm-media/main/assets/ss-20261231-001.lrc",
       "cover_url": "https://raw.githubusercontent.com/Intelex-AI/sonicswarm-media/main/assets/ss-20261231-001.jpg",
       "cover_portrait_url": "https://raw.githubusercontent.com/Intelex-AI/sonicswarm-media/main/assets/ss-20261231-001_portrait.jpg",
@@ -51,8 +51,8 @@
       "key": "C major",
       "mood": "uplifting",
       "duration_sec": 32.0,
-      "audio_url": "https://github.com/Intelex-AI/sonicswarm-media/releases/download/tracks-2027-01/ss-20261231-003.mp3",
-      "short_audio_url": "https://github.com/Intelex-AI/sonicswarm-media/releases/download/tracks-2027-01/ss-20261231-003_short.mp3",
+      "audio_url": "https://github.com/Intelex-AI/sonicswarm-media/releases/download/tracks-2026-12/ss-20261231-003.mp3",
+      "short_audio_url": "https://github.com/Intelex-AI/sonicswarm-media/releases/download/tracks-2026-12/ss-20261231-003_short.mp3",
       "lrc_url": "https://raw.githubusercontent.com/Intelex-AI/sonicswarm-media/main/assets/ss-20261231-003.lrc",
       "cover_url": "https://raw.githubusercontent.com/Intelex-AI/sonicswarm-media/main/assets/ss-20261231-003.jpg",
       "cover_portrait_url": "https://raw.githubusercontent.com/Intelex-AI/sonicswarm-media/main/assets/ss-20261231-003_portrait.jpg",
