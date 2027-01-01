@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T02:18:40Z",
+  "generated_at": "2027-01-01T02:21:22Z",
   "scheduler": {
     "paused": false,
     "auto_publish": false,
@@ -30,7 +30,7 @@
     }
   },
   "queue": {
-    "briefs_pending": 1,
+    "briefs_pending": 2,
     "awaiting_approval": 2,
     "scheduled": 0
   },
