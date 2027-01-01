@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T02:29:01Z",
+  "generated_at": "2027-01-01T02:32:54Z",
   "current_phase": "phase1_discovery",
   "phases": [
     {
@@ -200,12 +200,12 @@
   ],
   "strategy_notes": [
     {
-      "created_at": "2027-01-01T02:29:01Z",
+      "created_at": "2027-01-01T02:32:54Z",
       "title": "Seeded from your Anghami taste DNA",
       "body": "Insufficient per-cluster YouTube samples yet (need 3+ videos and 500+ views per cluster). Following your SS playlist cluster weights until performance data accumulates."
     },
     {
-      "created_at": "2027-01-01T02:29:01Z",
+      "created_at": "2027-01-01T02:32:54Z",
       "title": "English vs Arabic Audience Split",
       "body": "Running separate pure English clips (US/UK/EU, 21:00 Cairo) and pure Arabic clips (Egypt/Gulf, 19:00 Cairo) at 75% EN / 25% AR until both audiences have 2+ scored tracks."
     }
