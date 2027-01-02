@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0b12">
+  <title>SonicSwarm</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">◉</span><h1 data-i18n="appName">SonicSwarm</h1></div>
+    <div class="top-actions">
+      <span id="sourceBadge" class="chip small"></span>
+      <button id="refreshBtn" class="icon-btn" data-i18n-title="refresh" title="Refresh">⟳</button>
+      <button id="langBtn" class="icon-btn" title="العربية / English">ع/E</button>
+      <button id="settingsBtn" class="icon-btn" data-i18n-title="settings" title="Settings">⚙</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="tab-player" class="tab active">
+      <div class="np-card">
+        <img id="npCover" class="cover" alt="" src="icons/icon.svg">
+        <div class="np-info">
+          <h2 id="npTitle" data-i18n="nothingPlaying">Nothing playing</h2>
+          <p id="npSub" class="muted" data-i18n="pickTrack"></p>
+        </div>
+      </div>
+      <canvas id="wave" class="wave" height="64"></canvas>
+      <div class="times"><span id="tCur">0:00</span><span id="tDur">0:00</span></div>
+      <div class="controls">
+        <button id="shuffleBtn" class="icon-btn" data-i18n-title="shuffle">⤮</button>
+        <button id="prevBtn" class="icon-btn big" data-i18n-title="prev">⏮</button>
+        <button id="playBtn" class="play-btn" data-i18n-title="play">▶</button>
+        <button id="nextBtn" class="icon-btn big" data-i18n-title="next">⏭</button>
+        <button id="repeatBtn" class="icon-btn" data-i18n-title="repeat">⟳</button>
+      </div>
+      <p id="audioMsg" class="warn hidden"></p>
+      <div class="row-wrap">
+        <label class="muted" for="sleepSel" data-i18n="sleepTimer">Sleep timer</label>
+        <select id="sleepSel"></select>
+        <span id="sleepLeft" class="chip small hidden"></span>
+      </div>
+      <div class="row-wrap" id="feedbackRow">
+        <button class="chip btn" data-signal="like">👍 <span data-i18n="like"></span></button>
+        <button class="chip btn" data-signal="dislike">👎 <span data-i18n="dislike"></span></button>
+        <button class="chip btn" data-signal="more_like">➕ <span data-i18n="moreLike"></span></button>
+        <button class="chip btn" data-signal="less_like">➖ <span data-i18n="lessLike"></span></button>
+        <button class="chip btn" id="favBtn">♥</button>
+        <button class="chip btn hidden" id="npVideoBtn">🎬 <span data-i18n="watchVideo">Watch Full Video</span></button>
+      </div>
+      <p id="fbMsg" class="muted hidden"></p>
+      <h3 id="lyricsTitle" data-i18n="lyrics">Lyrics</h3>
+      <div id="lyrics" class="lyrics"></div>
+      <h3 data-i18n="queue">Up next</h3>
+      <div id="queueList" class="list"></div>
+    </section>
+
+    <section id="tab-library" class="tab"></section>
+    <section id="tab-growth" class="tab"></section>
+    <section id="tab-stats" class="tab"></section>
+  </main>
+
+  <div id="mini" class="mini hidden">
+    <img id="miniCover" alt="" src="icons/icon.svg">
+    <div class="mini-text"><strong id="miniTitle"></strong><small id="miniSub" class="muted"></small></div>
+    <button id="miniPlay" class="icon-btn">▶</button>
+    <div class="mini-progress"><div id="miniBar"></div></div>
+  </div>
+
+  <nav class="tabs">
+    <button data-tab="player" class="active"><span>♫</span><small data-i18n="tabPlayer">Player</small></button>
+    <button data-tab="library"><span>☰</span><small data-i18n="tabLibrary">Library</small></button>
+    <button data-tab="growth"><span>↗</span><small data-i18n="tabGrowth">Growth</small></button>
+    <button data-tab="stats"><span>▥</span><small data-i18n="tabStats">Stats</small></button>
+  </nav>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button id="modalClose" class="icon-btn modal-x" aria-label="close">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <audio id="audio" preload="metadata"></audio>
+  <script src="lrc.js"></script>
+  <script src="i18n.js"></script>
+  <script src="charts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

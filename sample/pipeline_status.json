@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "generated_at": "2027-01-02T14:49:33Z",
+  "scheduler": {
+    "paused": false,
+    "auto_publish": false,
+    "dry_run": false
+  },
+  "kaggle": {
+    "weekly_quota_hours": 30.0,
+    "remaining_hours": null,
+    "used_hours": null,
+    "resets_at": "2027-01-09T00:00:00Z",
+    "last_batch_at": "2026-12-31T18:01:40Z",
+    "last_batch_status": "running"
+  },
+  "youtube_quota": {
+    "reset_at_utc": "2027-01-03T08:00:00Z",
+    "videos_insert": {
+      "used": 6,
+      "limit": 100
+    },
+    "search_list": {
+      "used": 0,
+      "limit": 100
+    },
+    "general_units": {
+      "used": 250,
+      "limit": 10000
+    }
+  },
+  "queue": {
+    "briefs_pending": 7,
+    "awaiting_approval": 2,
+    "scheduled": 3
+  },
+  "last_successful_batch_at": "2026-12-31T18:01:40Z",
+  "compliance_blocks_7d": 0,
+  "recent_blocks": []
+}

@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "generated_at": "2027-01-02T14:49:33Z",
+  "current_phase": "phase1_discovery",
+  "phases": [
+    {
+      "id": "phase1_discovery",
+      "name": "Phase 1 · Discovery",
+      "description": "2 full songs + 4–5 Shorts per week to test genres, BPMs and languages.",
+      "status": "active"
+    },
+    {
+      "id": "phase2_scale_winners",
+      "name": "Phase 2 · Scale Winners",
+      "description": "3 songs/week + 1 Short/day shifting toward top retention & CTR clusters.",
+      "status": "upcoming"
+    },
+    {
+      "id": "phase3_compilations",
+      "name": "Phase 3 · Compilation Mixes",
+      "description": "Bi-weekly 30–60 min mixes built from existing unique tracks to push watch hours.",
+      "status": "upcoming"
+    },
+    {
+      "id": "ypp_tier1",
+      "name": "YPP Tier 1",
+      "description": "500 subs + 3 uploads/90d + 3,000 long-form hours (12 mo) or 3M Shorts views (90 d).",
+      "status": "upcoming"
+    },
+    {
+      "id": "ypp_tier2",
+      "name": "YPP Tier 2",
+      "description": "1,000 subs + 4,000 long-form hours (12 mo) or 10M Shorts views (90 d).",
+      "status": "upcoming"
+    }
+  ],
+  "milestones": {
+    "subscribers": {
+      "current": 53.0,
+      "tier1_target": 500,
+      "tier2_target": 1000,
+      "alt_tier1_target": null,
+      "alt_tier2_target": null
+    },
+    "long_form_watch_hours_12mo": {
+      "current": 0.0,
+      "tier1_target": 3000.0,
+      "tier2_target": 4000.0,
+      "alt_tier1_target": null,
+      "alt_tier2_target": null
+    },
+    "shorts_views_90d": {
+      "current": 5400.0,
+      "tier1_target": 3000000,
+      "tier2_target": 10000000,
+      "alt_tier1_target": null,
+      "alt_tier2_target": null
+    },
+    "uploads_90d": {
+      "current": 3,
+      "tier1_target": 3,
+      "tier2_target": null,
+      "alt_tier1_target": null,
+      "alt_tier2_target": null
+    }
+  },
+  "eta": {
+    "ypp_tier1": {
+      "date": null,
+      "confidence": "unknown",
+      "based_on_days": 14,
+      "limiting_factor": null
+    },
+    "ypp_tier2": {
+      "date": null,
+      "confidence": "unknown",
+      "based_on_days": 14,
+      "limiting_factor": null
+    }
+  },
+  "growth_rate_14d": {
+    "subs_per_day": 0.0,
+    "watch_hours_per_day": 0.0,
+    "shorts_views_per_day": 60.0
+  },
+  "schedule": {
+    "long_per_week": 2,
+    "shorts_per_week": 5,
+    "compilations_per_2_weeks": 0,
+    "bpm_window": [
+      76,
+      138
+    ],
+    "genre_mix": {
+      "Alternative Hard Rock": 0.55,
+      "Cinematic Electronic Rock": 0.2,
+      "Egyptian Melodic Trap": 0.15,
+      "Arabic Emotional Indie": 0.1
+    },
+    "language_mix": {
+      "en": 0.75,
+      "ar": 0.25
+    },
+    "slots": [
+      {
+        "weekday": "Sun",
+        "time_cairo": "21:00",
+        "kind": "long"
+      },
+      {
+        "weekday": "Thu",
+        "time_cairo": "19:00",
+        "kind": "long"
+      },
+      {
+        "weekday": "Fri",
+        "time_cairo": "21:00",
+        "kind": "short"
+      },
+      {
+        "weekday": "Mon",
+        "time_cairo": "19:00",
+        "kind": "short"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "date_cairo": "2027-01-02",
+      "time_cairo": "17:09",
+      "publish_at_utc": "2027-01-02T15:09:08Z",
+      "kind": "long",
+      "track_id": "ss-20270101-003",
+      "title": "Crimson Ashes",
+      "status": "scheduled"
+    },
+    {
+      "date_cairo": "2027-01-02",
+      "time_cairo": "19:09",
+      "publish_at_utc": "2027-01-02T17:09:16Z",
+      "kind": "long",
+      "track_id": "ss-20270101-004",
+      "title": "Chokehold",
+      "status": "scheduled"
+    },
+    {
+      "date_cairo": "2027-01-02",
+      "time_cairo": "21:09",
+      "publish_at_utc": "2027-01-02T19:09:23Z",
+      "kind": "long",
+      "track_id": "ss-20270101-005",
+      "title": "CRIMSON GRAVITY",
+      "status": "scheduled"
+    },
+    {
+      "date_cairo": "2027-01-03",
+      "time_cairo": "21:00",
+      "publish_at_utc": "2027-01-03T19:00:00Z",
+      "kind": "long",
+      "track_id": null,
+      "title": "Next song (planned)",
+      "status": "planned"
+    },
+    {
+      "date_cairo": "2027-01-04",
+      "time_cairo": "19:00",
+      "publish_at_utc": "2027-01-04T17:00:00Z",
+      "kind": "short",
+      "track_id": null,
+      "title": "Next Short (planned)",
+      "status": "planned"
+    },
+    {
+      "date_cairo": "2027-01-07",
+      "time_cairo": "19:00",
+      "publish_at_utc": "2027-01-07T17:00:00Z",
+      "kind": "long",
+      "track_id": null,
+      "title": "Next song (planned)",
+      "status": "planned"
+    },
+    {
+      "date_cairo": "2027-01-08",
+      "time_cairo": "21:00",
+      "publish_at_utc": "2027-01-08T19:00:00Z",
+      "kind": "short",
+      "track_id": null,
+      "title": "Next Short (planned)",
+      "status": "planned"
+    },
+    {
+      "date_cairo": "2027-01-10",
+      "time_cairo": "21:00",
+      "publish_at_utc": "2027-01-10T19:00:00Z",
+      "kind": "long",
+      "track_id": null,
+      "title": "Next song (planned)",
+      "status": "planned"
+    },
+    {
+      "date_cairo": "2027-01-11",
+      "time_cairo": "19:00",
+      "publish_at_utc": "2027-01-11T17:00:00Z",
+      "kind": "short",
+      "track_id": null,
+      "title": "Next Short (planned)",
+      "status": "planned"
+    },
+    {
+      "date_cairo": "2027-01-14",
+      "time_cairo": "19:00",
+      "publish_at_utc": "2027-01-14T17:00:00Z",
+      "kind": "long",
+      "track_id": null,
+      "title": "Next song (planned)",
+      "status": "planned"
+    },
+    {
+      "date_cairo": "2027-01-15",
+      "time_cairo": "21:00",
+      "publish_at_utc": "2027-01-15T19:00:00Z",
+      "kind": "short",
+      "track_id": null,
+      "title": "Next Short (planned)",
+      "status": "planned"
+    }
+  ],
+  "strategy_notes": [
+    {
+      "created_at": "2027-01-02T14:49:33Z",
+      "title": "Seeded from your Anghami taste DNA",
+      "body": "Insufficient per-cluster YouTube samples yet (need 3+ videos and 500+ views per cluster). Following your SS playlist cluster weights until performance data accumulates."
+    },
+    {
+      "created_at": "2027-01-02T14:49:33Z",
+      "title": "English vs Arabic Audience Split",
+      "body": "Running separate pure English clips (US/UK/EU, 21:00 Cairo) and pure Arabic clips (Egypt/Gulf, 19:00 Cairo) at 75% EN / 25% AR until both audiences have 2+ scored tracks."
+    },
+    {
+      "created_at": "2027-01-02T14:49:33Z",
+      "title": "YouTube Manager · Channel Action Plan",
+      "body": "Channel at 53 subs & 5 total views with 3 uploaded/scheduled tracks. Focus this week: keep EN rock drops at 21:00 Cairo, pair each release with a linked #Short (+23h), and pin the engagement comment within the first hour to trigger early session velocity."
+    }
+  ],
+  "throttle": {
+    "active": false,
+    "reason": null
+  }
+}
