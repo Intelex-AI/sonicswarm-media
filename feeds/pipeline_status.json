@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T14:49:33Z",
+  "generated_at": "2027-01-02T15:00:12Z",
   "scheduler": {
     "paused": false,
-    "auto_publish": false,
+    "auto_publish": true,
     "dry_run": false
   },
   "kaggle": {

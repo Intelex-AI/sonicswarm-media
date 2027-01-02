@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T14:49:33Z",
+  "generated_at": "2027-01-02T15:00:12Z",
   "current_phase": "phase1_discovery",
   "phases": [
     {
@@ -84,8 +84,8 @@
     "shorts_views_per_day": 60.0
   },
   "schedule": {
-    "long_per_week": 2,
-    "shorts_per_week": 5,
+    "long_per_week": 3,
+    "shorts_per_week": 7,
     "compilations_per_2_weeks": 0,
     "bpm_window": [
       76,
@@ -121,6 +121,11 @@
         "weekday": "Mon",
         "time_cairo": "19:00",
         "kind": "short"
+      },
+      {
+        "weekday": "Tue",
+        "time_cairo": "19:00",
+        "kind": "long"
       }
     ]
   },
@@ -171,6 +176,15 @@
       "status": "planned"
     },
     {
+      "date_cairo": "2027-01-05",
+      "time_cairo": "19:00",
+      "publish_at_utc": "2027-01-05T17:00:00Z",
+      "kind": "long",
+      "track_id": null,
+      "title": "Next song (planned)",
+      "status": "planned"
+    },
+    {
       "date_cairo": "2027-01-07",
       "time_cairo": "19:00",
       "publish_at_utc": "2027-01-07T17:00:00Z",
@@ -207,6 +221,15 @@
       "status": "planned"
     },
     {
+      "date_cairo": "2027-01-12",
+      "time_cairo": "19:00",
+      "publish_at_utc": "2027-01-12T17:00:00Z",
+      "kind": "long",
+      "track_id": null,
+      "title": "Next song (planned)",
+      "status": "planned"
+    },
+    {
       "date_cairo": "2027-01-14",
       "time_cairo": "19:00",
       "publish_at_utc": "2027-01-14T17:00:00Z",
@@ -227,17 +250,22 @@
   ],
   "strategy_notes": [
     {
-      "created_at": "2027-01-02T14:49:33Z",
+      "created_at": "2027-01-02T15:00:10Z",
+      "title": "CEO Orchestrator · INIT_STRATEGY",
+      "body": "Activated initial monetization strategy 'Dark Rock EN Focus': Pure English Alternative Hard Rock tracks with fast 3h linked Shorts build initial subs & rock-audience CTR fastest."
+    },
+    {
+      "created_at": "2027-01-02T15:00:12Z",
       "title": "Seeded from your Anghami taste DNA",
       "body": "Insufficient per-cluster YouTube samples yet (need 3+ videos and 500+ views per cluster). Following your SS playlist cluster weights until performance data accumulates."
     },
     {
-      "created_at": "2027-01-02T14:49:33Z",
+      "created_at": "2027-01-02T15:00:12Z",
       "title": "English vs Arabic Audience Split",
       "body": "Running separate pure English clips (US/UK/EU, 21:00 Cairo) and pure Arabic clips (Egypt/Gulf, 19:00 Cairo) at 75% EN / 25% AR until both audiences have 2+ scored tracks."
     },
     {
-      "created_at": "2027-01-02T14:49:33Z",
+      "created_at": "2027-01-02T15:00:12Z",
       "title": "YouTube Manager · Channel Action Plan",
       "body": "Channel at 53 subs & 5 total views with 3 uploaded/scheduled tracks. Focus this week: keep EN rock drops at 21:00 Cairo, pair each release with a linked #Short (+23h), and pin the engagement comment within the first hour to trigger early session velocity."
     }
