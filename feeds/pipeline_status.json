@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T04:47:15Z",
+  "generated_at": "2027-01-02T08:13:32Z",
   "scheduler": {
     "paused": false,
     "auto_publish": false,
@@ -15,7 +15,7 @@
     "last_batch_status": "running"
   },
   "youtube_quota": {
-    "reset_at_utc": "2027-01-02T08:00:00Z",
+    "reset_at_utc": "2027-01-03T08:00:00Z",
     "videos_insert": {
       "used": 0,
       "limit": 100
