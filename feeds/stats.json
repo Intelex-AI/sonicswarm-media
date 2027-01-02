@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T08:13:32Z",
+  "generated_at": "2027-01-02T14:49:33Z",
   "source": "youtube_analytics",
   "channel": {
     "title": "SonicSwarm",
     "subscribers": 53,
     "total_views": 5,
     "watch_hours_total": 0.0,
-    "total_tracks_published": 0,
+    "total_tracks_published": 3,
     "avg_retention_pct": 0.0,
     "avg_ctr_pct": 0.0
   },
@@ -216,7 +216,14 @@
       "subs_total": 53
     }
   ],
-  "genre_performance": [],
+  "genre_performance": [
+    {
+      "genre_cluster": "Alternative Hard Rock",
+      "videos": 3,
+      "avg_retention_pct": 0.0,
+      "views_per_video": 0.0
+    }
+  ],
   "shorts": {
     "views_90d": 5400,
     "engaged_views_90d": 3100

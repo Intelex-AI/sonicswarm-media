@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T08:13:32Z",
+  "generated_at": "2027-01-02T14:49:33Z",
   "scheduler": {
     "paused": false,
     "auto_publish": false,
@@ -17,7 +17,7 @@
   "youtube_quota": {
     "reset_at_utc": "2027-01-03T08:00:00Z",
     "videos_insert": {
-      "used": 0,
+      "used": 6,
       "limit": 100
     },
     "search_list": {
@@ -25,14 +25,14 @@
       "limit": 100
     },
     "general_units": {
-      "used": 0,
+      "used": 250,
       "limit": 10000
     }
   },
   "queue": {
     "briefs_pending": 7,
-    "awaiting_approval": 5,
-    "scheduled": 0
+    "awaiting_approval": 2,
+    "scheduled": 3
   },
   "last_successful_batch_at": "2026-12-31T18:01:40Z",
   "compliance_blocks_7d": 0,
