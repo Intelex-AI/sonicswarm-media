@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T01:49:45Z",
+  "generated_at": "2027-01-02T04:47:15Z",
   "scheduler": {
     "paused": false,
     "auto_publish": false,
@@ -10,7 +10,7 @@
     "weekly_quota_hours": 30.0,
     "remaining_hours": null,
     "used_hours": null,
-    "resets_at": "2027-01-02T00:00:00Z",
+    "resets_at": "2027-01-09T00:00:00Z",
     "last_batch_at": "2026-12-31T18:01:40Z",
     "last_batch_status": "running"
   },
@@ -30,7 +30,7 @@
     }
   },
   "queue": {
-    "briefs_pending": 5,
+    "briefs_pending": 7,
     "awaiting_approval": 5,
     "scheduled": 0
   },
